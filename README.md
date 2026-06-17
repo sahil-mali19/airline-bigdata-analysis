@@ -57,7 +57,7 @@
 ## 🚀 Quick Start (Local Simulation)
 
 ```bash
-git clone https://github.com/sahilmali/airline-bigdata-analysis.git
+git clone https://github.com/sahil-mali19/airline-bigdata-analysis.git
 cd airline-bigdata-analysis
 pip install -r requirements.txt
 python notebooks/airline_bigdata_analysis.py
